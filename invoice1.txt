@@ -1,0 +1,20 @@
+R A I N B O W   T R A D E R S
+GSTIN: 29ABCDE1234F2Z5
+No. 44, Market Road, Bangalore – 560001
+
+Invoice No: INV-2025
+Invoice Date: 05/11/2025
+
+Bill To:
+MGM Supermarket
+No.12, MG Road, Bangalore – 560042
+
+Item Description            Qty    Price
+---------------------------------------------------
+Premium Rice (25kg)         02     ₹4,500
+Organic Sugar (10kg)        01     ₹1,500
+---------------------------------------------------
+
+Total Amount Payable: ₹10,500
+
+Thank you for your business!

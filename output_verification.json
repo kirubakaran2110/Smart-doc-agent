@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "field": "invoice_number",
+      "present": true,
+      "value": "#ACM-55019"
+    },
+    {
+      "field": "date",
+      "present": true,
+      "value": "22/04/2025"
+    },
+    {
+      "field": "amount",
+      "present": true,
+      "value": "n9,000"
+    },
+    {
+      "field": "company",
+      "present": true,
+      "value": "ACME CORPORATION"
+    }
+  ],
+  "amount_in_summary": true,
+  "confidence": 100.0
+}
